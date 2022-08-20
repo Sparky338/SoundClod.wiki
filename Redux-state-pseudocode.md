@@ -8,7 +8,7 @@ Store = {
                 album: {
                     albumData (title, description, imageUrl, createdAt, updatedAt),
                     user: {userData of author}
-                }
+                },
                 comments: {
                     commentId: {
                             commentData (body, createdAt, updatedAt),
