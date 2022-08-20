@@ -20,7 +20,7 @@ Store = {
     },
     allAlbums: {
         albumId: {
-            albumData,
+            albumData (title, description, imageUrl, createdAt, updatedAt),
             user: {userData of author}
         },
         optionalOrderedList: []
