@@ -1,7 +1,7 @@
 ```js
 Store = {
    session: {},
-   songDetail: {
+   allSongs: {
         songId: {
                 songData,
                 user: {userData of author},
