@@ -3,15 +3,15 @@ Store = {
    session: {},
    allSongs: {
         songId: {
-                songData,
+                songData (title, description, url, imageUrl, createdAt, updatedAt),
                 user: {userData of author},
                 album: {
-                    albumData,
+                    albumData (title, description, imageUrl, createdAt, updatedAt),
                     user: {userData of author}
                 }
                 comments: {
                     commentId: {
-                            commentData,
+                            commentData (body, createdAt, updatedAt),
                             user: {userData of author}
                     },
                     optionalOrderedList: []
