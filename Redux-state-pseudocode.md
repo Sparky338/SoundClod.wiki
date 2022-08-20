@@ -14,7 +14,7 @@ Store = {
                             commentData (body, createdAt, updatedAt),
                             user: {userData of author}
                     },
-                    optionalOrderedList: []
+                    optionalOrderedList: [];
                 }
         }
     },
