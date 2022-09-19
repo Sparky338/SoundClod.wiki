@@ -9,15 +9,16 @@ Store = {
                     albumData (title, description, imageUrl, createdAt, updatedAt),
                     user: {userData of author}
                 },
-                comments: {
-                    commentId: {
-                            commentData (body, createdAt, updatedAt),
-                            user: {userData of author}
-                    },
-                    optionalOrderedList: [];
-                }
+
         }
     },
+    comments: {
+              commentId: {
+                    commentData (body, createdAt, updatedAt),
+                    user: {userData of author}
+                    },
+              optionalOrderedList: [];
+              }
     allAlbums: {
         albumId: {
             albumData (title, description, imageUrl, createdAt, updatedAt),
