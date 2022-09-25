@@ -1,10 +1,8 @@
-## Planned Features: 
+## Current Features: 
 - Songs 
 - Comments 
-- Required audio player
+- Audio player
 
-## Potential features:
-- Playlists
+## Planned Future features:
 - User Pages
-- Wave Forms
-- Likes
+- Album pages and functionality
